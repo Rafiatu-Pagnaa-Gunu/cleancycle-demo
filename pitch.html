@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CleanCycle - Investor Pitch Deck</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body {
+margin: 0;
+font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+}
+.slide {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding: 3rem;
+scroll-snap-align: start;
+}
+.slide-container {
+scroll-snap-type: y mandatory;
+overflow-y: scroll;
+height: 100vh;
+}
+.gradient-text {
+background: linear-gradient(135deg, #6BBE44 0%, #2B9BD9 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+@keyframes fadeInUp {
+from {
+opacity: 0;
+transform: translateY(30px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+.animate-in {
+animation: fadeInUp 0.8s ease-out;
+}
+.stat-card {
+background: white;
+border-radius: 1rem;
+padding: 1.5rem;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+transition: transform 0.3s ease;
+}
+.stat-card:hover {
+transform: translateY(-5px);
+}
+</style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Slide 1: Cover -->
+<div class="slide bg-gradient-to-br from-green-500 via-emerald-600 to-teal-700 text-white">
+<div class="max-w-6xl mx-auto text-center">
+<div class="mb-8 flex justify-center">
+<svg viewBox="0 0 100 100" class="w-32 h-32">
+<path d="M30 50 Q20 30 35 20 L40 25 Q30 32 35 45" fill="white" opacity="0.9"/>
+<path d="M50 70 Q30 75 25 60 L30 55 Q35 65 48 63" fill="white" opacity="0.9"/>
+<path d="M70 50 Q80 70 65 80 L60 75 Q70 68 65 55" fill="white" opacity="0.9"/>
+<rect x="40" y="35" width="20" height="25" rx="2" fill="#2B9BD9"/>
+<rect x="40" y="32" width="20" height="4" rx="2" fill="#2B9BD9"/>
+<circle cx="50" cy="47" r="5" fill="#E91E63"/>
+</svg>
+</div>
+<h1 class="text-6xl font-bold mb-6 animate-in">CleanCycle</h1>
+<p class="text-3xl mb-4 opacity-90 animate-in">Transforming Waste into Opportunity</p>
+<p class="text-xl opacity-80 max-w-3xl mx-auto animate-in">
+A community-driven, technology-enabled circular economy solution for sustainable waste management in Tamale, Ghana
+</p>
+<div class="mt-12 text-sm opacity-70">
+Swipe down or scroll to continue →
+</div>
+</div>
+</div>
+
+<!-- Slide 2: The Problem -->
+<div class="slide bg-gray-900 text-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-8 text-red-400">The Problem</h2>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-red-900/30 p-8 rounded-2xl border border-red-500/30">
+<div class="text-6xl mb-4">🗑️</div>
+<h3 class="text-2xl font-bold mb-4">Waste Crisis</h3>
+<ul class="space-y-3 text-lg">
+<li>• Overflowing landfills and illegal dumping sites</li>
+<li>• Open burning causing air pollution and health hazards</li>
+<li>• Inadequate collection infrastructure</li>
+<li>• No waste segregation at source</li>
+</ul>
+</div>
+<div class="bg-red-900/30 p-8 rounded-2xl border border-red-500/30">
+<div class="text-6xl mb-4">😷</div>
+<h3 class="text-2xl font-bold mb-4">Human Impact</h3>
+<ul class="space-y-3 text-lg">
+<li>• Cholera and malaria outbreaks from stagnant waste</li>
+<li>• Respiratory diseases from toxic smoke</li>
+<li>• Environmental degradation</li>
+<li>• Youth unemployment and economic stagnation</li>
+</ul>
+</div>
+</div>
+<div class="mt-12 text-center">
+<p class="text-3xl font-bold text-red-300">Tamale needs a sustainable solution NOW</p>
+</div>
+</div>
+</div>
+
+<!-- Slide 3: Our Solution -->
+<div class="slide bg-gradient-to-br from-green-50 to-blue-50">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-8 gradient-text">Our Solution</h2>
+<p class="text-2xl text-gray-700 mb-12">A 360° circular economy approach combining technology, community engagement, and youth employment</p>
+
+<div class="grid md:grid-cols-3 gap-6">
+<div class="stat-card">
+<div class="text-5xl mb-4">📱</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2">Smart Technology</h3>
+<p class="text-gray-600">Mobile app for on-demand waste pickup, real-time tracking, and digital payments</p>
+</div>
+<div class="stat-card">
+<div class="text-5xl mb-4">🏍️</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2">Motorking Fleet</h3>
+<p class="text-gray-600">Trained youth collectors using tricycles for door-to-door service with waste segregation</p>
+</div>
+<div class="stat-card">
+<div class="text-5xl mb-4">♻️</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2">Circular Economy</h3>
+<p class="text-gray-600">Plastic to recyclers, organic waste to composters, residual waste to IRECOP</p>
+</div>
+<div class="stat-card">
+<div class="text-5xl mb-4">👥</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2">Community First</h3>
+<p class="text-gray-600">Partnerships with chiefs, assemblies, and local councils for sustained engagement</p>
+</div>
+<div class="stat-card">
+<div class="text-5xl mb-4">💚</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2">Behavior Change</h3>
+<p class="text-gray-600">SBCC campaigns to discourage burning and promote sustainable waste practices</p>
+</div>
+<div class="stat-card">
+<div class="text-5xl mb-4">💼</div>
+<h3 class="text-xl font-bold text-gray-800 mb-2">Green Jobs</h3>
+<p class="text-gray-600">Creating 100+ sustainable employment opportunities for youth</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 4: How It Works -->
+<div class="slide bg-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12 text-gray-800">How It Works</h2>
+
+<div class="space-y-8">
+<div class="flex items-start gap-6 bg-green-50 p-6 rounded-2xl">
+<div class="bg-green-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold flex-shrink-0">1</div>
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-2">Customer Books Pickup</h3>
+<p class="text-gray-600 text-lg">Via mobile app or phone call. Select waste type, location, and preferred time. Pay through mobile money or cash.</p>
+</div>
+</div>
+
+<div class="flex items-start gap-6 bg-blue-50 p-6 rounded-2xl">
+<div class="bg-blue-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold flex-shrink-0">2</div>
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-2">Motorking Collector Responds</h3>
+<p class="text-gray-600 text-lg">Trained youth collector receives notification, navigates to location, and collects waste with proper segregation.</p>
+</div>
+</div>
+
+<div class="flex items-start gap-6 bg-purple-50 p-6 rounded-2xl">
+<div class="bg-purple-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold flex-shrink-0">3</div>
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-2">Waste is Weighed & Recorded</h3>
+<p class="text-gray-600 text-lg">Using digital scales, waste is measured and data is logged in the app for transparency and accountability.</p>
+</div>
+</div>
+
+<div class="flex items-start gap-6 bg-yellow-50 p-6 rounded-2xl">
+<div class="bg-yellow-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold flex-shrink-0">4</div>
+<div>
+<h3 class="text-2xl font-bold text-gray-800 mb-2">Waste is Processed</h3>
+<p class="text-gray-600 text-lg">Plastic → Recyclers | Organic → Composters → Farmers | Residual → IRECOP for treatment/disposal</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 5: Market Opportunity -->
+<div class="slide bg-gradient-to-br from-indigo-900 to-purple-900 text-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12">Market Opportunity</h2>
+
+<div class="grid md:grid-cols-2 gap-8 mb-12">
+<div class="bg-white/10 backdrop-blur p-8 rounded-2xl">
+<h3 class="text-3xl font-bold mb-6 text-yellow-300">Target Market</h3>
+<div class="space-y-4 text-lg">
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Households</span>
+<span class="font-bold text-2xl">500+</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Food Vendors/Markets</span>
+<span class="font-bold text-2xl">70+</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Schools</span>
+<span class="font-bold text-2xl">20+</span>
+</div>
+<div class="flex justify-between items-center pt-3">
+<span class="text-xl font-bold">Total Addressable</span>
+<span class="font-bold text-3xl text-yellow-300">590+</span>
+</div>
+</div>
+</div>
+
+<div class="bg-white/10 backdrop-blur p-8 rounded-2xl">
+<h3 class="text-3xl font-bold mb-6 text-green-300">Revenue Potential</h3>
+<div class="space-y-4 text-lg">
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Per Pickup Fee</span>
+<span class="font-bold text-2xl">GHS 3-10</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Recyclables Sales</span>
+<span class="font-bold text-2xl">Variable</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Compost Sales</span>
+<span class="font-bold text-2xl">Variable</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/20 pb-3">
+<span>Grants & Funding</span>
+<span class="font-bold text-2xl">Seed</span>
+</div>
+<div class="text-sm text-yellow-200 mt-4">
+Scalable to 5,000+ households across Tamale metro area
+</div>
+</div>
+</div>
+</div>
+
+<div class="text-center bg-green-500 p-8 rounded-2xl">
+<p class="text-3xl font-bold">Ghana's waste management market is valued at $200M+ annually</p>
+<p class="text-xl mt-2 opacity-90">We're capturing an underserved segment with innovation</p>
+</div>
+</div>
+</div>
+
+<!-- Slide 6: Impact Metrics -->
+<div class="slide bg-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12 text-gray-800">Expected Impact (Year 1)</h2>
+
+<div class="grid md:grid-cols-3 gap-6 mb-12">
+<div class="text-center p-8 bg-gradient-to-br from-green-400 to-green-600 text-white rounded-2xl shadow-lg">
+<div class="text-6xl font-bold mb-2">100+</div>
+<div class="text-xl font-semibold">Green Jobs Created</div>
+<div class="text-sm opacity-90 mt-2">Youth employment opportunities</div>
+</div>
+<div class="text-center p-8 bg-gradient-to-br from-blue-400 to-blue-600 text-white rounded-2xl shadow-lg">
+<div class="text-6xl font-bold mb-2">500+</div>
+<div class="text-xl font-semibold">Tons of Waste Diverted</div>
+<div class="text-sm opacity-90 mt-2">From landfills and illegal dumps</div>
+</div>
+<div class="text-center p-8 bg-gradient-to-br from-purple-400 to-purple-600 text-white rounded-2xl shadow-lg">
+<div class="text-6xl font-bold mb-2">50%</div>
+<div class="text-xl font-semibold">Waste Recycled</div>
+<div class="text-sm opacity-90 mt-2">Circular economy contribution</div>
+</div>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-yellow-50 p-8 rounded-2xl border-2 border-yellow-300">
+<h3 class="text-2xl font-bold mb-4 text-gray-800">Environmental Impact</h3>
+<ul class="space-y-3 text-gray-700">
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Reduced CO2 emissions from waste burning</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Cleaner streets and waterways</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Soil enrichment through compost</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Climate action contribution</span>
+</li>
+</ul>
+</div>
+<div class="bg-blue-50 p-8 rounded-2xl border-2 border-blue-300">
+<h3 class="text-2xl font-bold mb-4 text-gray-800">Social Impact</h3>
+<ul class="space-y-3 text-gray-700">
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Reduced disease outbreaks</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Youth skill development and income</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Community pride and civic engagement</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-green-600 font-bold">✓</span>
+<span>Model for other Ghanaian cities</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 7: Technology Demo -->
+<div class="slide bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-8">Technology Platform</h2>
+<p class="text-2xl mb-12 text-gray-300">Our mobile app makes waste collection as easy as ordering a ride</p>
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h3 class="text-3xl font-bold mb-6 text-green-400">Customer Features</h3>
+<ul class="space-y-4 text-lg">
+<li class="flex items-start gap-3">
+<span class="text-green-400">📱</span>
+<span>One-tap booking with waste type selection</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-green-400">💳</span>
+<span>Digital payments (MTN MoMo, Vodafone Cash)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-green-400">📊</span>
+<span>Track waste diversion and environmental impact</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-green-400">⭐</span>
+<span>Rate collectors and provide feedback</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-green-400">📍</span>
+<span>Real-time collector tracking</span>
+</li>
+</ul>
+
+<h3 class="text-3xl font-bold mt-12 mb-6 text-blue-400">Collector Features</h3>
+<ul class="space-y-4 text-lg">
+<li class="flex items-start gap-3">
+<span class="text-blue-400">🗺️</span>
+<span>Route optimization and navigation</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-blue-400">⚖️</span>
+<span>Digital weight recording with photos</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-blue-400">💰</span>
+<span>Real-time earnings dashboard</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="text-blue-400">🎯</span>
+<span>Performance bonuses and incentives</span>
+</li>
+</ul>
+</div>
+
+<div class="bg-white rounded-3xl p-8 shadow-2xl">
+<div class="text-center mb-4">
+<div class="inline-block bg-gray-100 px-6 py-2 rounded-full text-gray-600 text-sm font-semibold">
+Interactive Demo Available
+</div>
+</div>
+<div class="aspect-[9/16] bg-gradient-to-br from-green-500 to-blue-600 rounded-2xl flex items-center justify-center overflow-hidden relative">
+<div class="absolute inset-0 bg-black/20"></div>
+<div class="relative z-10 text-center p-8">
+<div class="text-6xl mb-4">📱</div>
+<h4 class="text-2xl font-bold mb-2">CleanCycle App</h4>
+<p class="text-sm opacity-90 mb-6">Fully functional prototype ready</p>
+<div class="bg-white/20 backdrop-blur rounded-lg p-4 text-sm">
+<p>✓ Customer booking flow</p>
+<p>✓ Collector dashboard</p>
+<p>✓ Payment integration</p>
+<p>✓ Impact tracking</p>
+</div>
+</div>
+</div>
+<p class="text-gray-600 text-center mt-4 text-sm">
+<a href="#" class="text-blue-600 font-semibold underline">View live demo →</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 8: Business Model -->
+<div class="slide bg-gradient-to-br from-green-50 to-emerald-50">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12 text-gray-800">Business Model Canvas</h2>
+
+<div class="grid md:grid-cols-3 gap-6">
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-blue-600">Key Partners</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• TaMA & Sagnarigu Assemblies</li>
+<li>• EPA & NRCC</li>
+<li>• IRECOP</li>
+<li>• Recycling companies</li>
+<li>• Composters (CORD-Ghana)</li>
+<li>• Chiefs & youth groups</li>
+</ul>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-purple-600">Key Activities</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• Door-to-door collection</li>
+<li>• Waste segregation</li>
+<li>• Recycling & composting</li>
+<li>• SBCC campaigns</li>
+<li>• Youth training</li>
+<li>• App maintenance</li>
+</ul>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-green-600">Key Resources</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• Motorking tricycles</li>
+<li>• Mobile app platform</li>
+<li>• Trained youth workforce</li>
+<li>• Collection points</li>
+<li>• Digital scales</li>
+<li>• Media networks</li>
+</ul>
+</div>
+
+<div class="bg-green-500 text-white p-6 rounded-xl shadow-md md:col-span-2">
+<h3 class="text-lg font-bold mb-3">Value Proposition</h3>
+<ul class="text-sm space-y-1">
+<li>✓ Cleaner, healthier communities</li>
+<li>✓ 100+ sustainable green jobs for youth</li>
+<li>✓ Climate action & reduced emissions</li>
+<li>✓ Data-driven waste management solutions</li>
+<li>✓ Affordable, reliable, and accessible services</li>
+</ul>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-orange-600">Channels</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• Mobile app</li>
+<li>• Door-to-door service</li>
+<li>• Community meetings</li>
+<li>• Radio & TV</li>
+<li>• Social media</li>
+</ul>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-red-600">Customer Segments</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• 500+ households</li>
+<li>• 70+ food vendors</li>
+<li>• 20+ schools</li>
+<li>• Recycling companies</li>
+<li>• Organic composters</li>
+</ul>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-yellow-600">Cost Structure</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• Staff salaries & wages</li>
+<li>• Vehicle purchase & fuel</li>
+<li>• App development & IT</li>
+<li>• Marketing & training</li>
+<li>• Operations & logistics</li>
+</ul>
+</div>
+
+<div class="bg-white p-6 rounded-xl shadow-md">
+<h3 class="text-lg font-bold mb-3 text-teal-600">Revenue Streams</h3>
+<ul class="text-sm space-y-1 text-gray-700">
+<li>• Pay-per-pickup (GHS 3-10)</li>
+<li>• On-demand premium fees</li>
+<li>• Sale of recyclables</li>
+<li>• Compost sales to farmers</li>
+<li>• Grants & seed funding</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 9: Team & Partners -->
+<div class="slide bg-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12 text-gray-800">Our Team & Partners</h2>
+
+<div class="mb-12">
+<h3 class="text-3xl font-bold mb-6 text-green-600">Founding Organization</h3>
+<div class="bg-gradient-to-r from-green-100 to-blue-100 p-8 rounded-2xl">
+<h4 class="text-2xl font-bold mb-3 text-gray-800">Water-Lily Foundation</h4>
+<p class="text-gray-700 text-lg mb-4">
+A community-based organization dedicated to environmental restoration, youth empowerment, and sustainable development in Northern Ghana.
+</p>
+<div class="grid md:grid-cols-3 gap-4 text-sm">
+<div class="bg-white p-4 rounded-lg">
+<div class="font-bold text-green-600 mb-1">Mission</div>
+<div class="text-gray-600">Transform communities through sustainable solutions</div>
+</div>
+<div class="bg-white p-4 rounded-lg">
+<div class="font-bold text-blue-600 mb-1">Experience</div>
+<div class="text-gray-600">Community engagement & environmental projects</div>
+</div>
+<div class="bg-white p-4 rounded-lg">
+<div class="font-bold text-purple-600 mb-1">Network</div>
+<div class="text-gray-600">Strong ties with local assemblies & chiefs</div>
+</div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="text-3xl font-bold mb-6 text-blue-600">Strategic Partners</h3>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-200">
+<h4 class="font-bold text-xl mb-3 text-gray-800">Government & Regulatory</h4>
+<ul class="space-y-2 text-gray-700">
+<li>• <strong>TaMA & Sagnarigu Municipal Assemblies</strong> - Local government support</li>
+<li>• <strong>EPA (Environmental Protection Agency)</strong> - Compliance & guidance</li>
+<li>• <strong>NRCC (National Recycling Commission)</strong> - Policy alignment</li>
+</ul>
+</div>
+<div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-200">
+<h4 class="font-bold text-xl mb-3 text-gray-800">Waste Processing Partners</h4>
+<ul class="space-y-2 text-gray-700">
+<li>• <strong>IRECOP</strong> - Advanced waste treatment & disposal</li>
+<li>• <strong>Modern City Plastic Recycling</strong> - Plastic waste processing</li>
+<li>• <strong>CORD-Ghana</strong> - Organic waste composting</li>
+</ul>
+</div>
+<div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-200">
+<h4 class="font-bold text-xl mb-3 text-gray-800">Community Partners</h4>
+<ul class="space-y-2 text-gray-700">
+<li>• <strong>Traditional Chiefs</strong> - Community mobilization</li>
+<li>• <strong>Youth Groups</strong> - Ambassadors & collectors</li>
+<li>• <strong>Local Councils</strong> - Community engagement</li>
+</ul>
+</div>
+<div class="bg-gray-50 p-6 rounded-xl border-2 border-gray-200">
+<h4 class="font-bold text-xl mb-3 text-gray-800">Media & Outreach</h4>
+<ul class="space-y-2 text-gray-700">
+<li>• <strong>Radio & TV Stations</strong> - Public awareness campaigns</li>
+<li>• <strong>Social Media Influencers</strong> - Digital engagement</li>
+<li>• <strong>NGOs & Private Sector</strong> - Collaboration opportunities</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 10: Roadmap -->
+<div class="slide bg-gradient-to-br from-purple-900 to-indigo-900 text-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12">Implementation Roadmap</h2>
+
+<div class="space-y-6">
+<div class="bg-white/10 backdrop-blur p-6 rounded-xl border-l-4 border-green-400">
+<div class="flex items-start gap-4">
+<div class="bg-green-400 text-gray-900 font-bold px-4 py-2 rounded-lg">Phase 1</div>
+<div class="flex-1">
+<h3 class="text-2xl font-bold mb-2">Pilot Launch (Months 1-3)</h3>
+<ul class="space-y-2 text-lg opacity-90">
+<li>✓ Recruit and train 20 youth collectors</li>
+<li>✓ Launch app in 2-3 pilot communities</li>
+<li>✓ Target 100 households, 10 vendors, 5 schools</li>
+<li>✓ Establish partnerships with recyclers and composters</li>
+<li>✓ Run initial SBCC campaigns</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="bg-white/10 backdrop-blur p-6 rounded-xl border-l-4 border-blue-400">
+<div class="flex items-start gap-4">
+<div class="bg-blue-400 text-gray-900 font-bold px-4 py-2 rounded-lg">Phase 2</div>
+<div class="flex-1">
+<h3 class="text-2xl font-bold mb-2">Scale Up (Months 4-6)</h3>
+<ul class="space-y-2 text-lg opacity-90">
+<li>✓ Expand to 500 households, 50 vendors, 15 schools</li>
+<li>✓ Hire 50 additional collectors</li>
+<li>✓ Introduce composting training for farmers</li>
+<li>✓ Launch media partnerships (TV, radio, social media)</li>
+<li>✓ Refine app based on user feedback</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="bg-white/10 backdrop-blur p-6 rounded-xl border-l-4 border-yellow-400">
+<div class="flex items-start gap-4">
+<div class="bg-yellow-400 text-gray-900 font-bold px-4 py-2 rounded-lg">Phase 3</div>
+<div class="flex-1">
+<h3 class="text-2xl font-bold mb-2">Full Deployment (Months 7-12)</h3>
+<ul class="space-y-2 text-lg opacity-90">
+<li>✓ Achieve targets: 500+ households, 70+ vendors, 20+ schools</li>
+<li>✓ 100+ trained collectors across Tamale</li>
+<li>✓ Monthly community cleanup exercises</li>
+<li>✓ Launch compost sales to farmers</li>
+<li>✓ Publish impact report with data insights</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="bg-white/10 backdrop-blur p-6 rounded-xl border-l-4 border-purple-400">
+<div class="flex items-start gap-4">
+<div class="bg-purple-400 text-gray-900 font-bold px-4 py-2 rounded-lg">Phase 4</div>
+<div class="flex-1">
+<h3 class="text-2xl font-bold mb-2">Regional Expansion (Year 2+)</h3>
+<ul class="space-y-2 text-lg opacity-90">
+<li>✓ Replicate model in other Northern Region cities</li>
+<li>✓ Develop franchise model for local entrepreneurs</li>
+<li>✓ Explore carbon credit opportunities</li>
+<li>✓ Position CleanCycle as Ghana's leading circular waste solution</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 11: Financial Projections -->
+<div class="slide bg-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12 text-gray-800">Financial Projections (Year 1)</h2>
+
+<div class="grid md:grid-cols-2 gap-8 mb-12">
+<div class="bg-green-50 p-8 rounded-2xl border-2 border-green-300">
+<h3 class="text-3xl font-bold mb-6 text-green-700">Revenue Streams</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center pb-3 border-b border-green-200">
+<span class="text-gray-700">Service Fees (Pickups)</span>
+<span class="font-bold text-xl text-gray-800">60%</span>
+</div>
+<div class="flex justify-between items-center pb-3 border-b border-green-200">
+<span class="text-gray-700">Recyclables Sales</span>
+<span class="font-bold text-xl text-gray-800">15%</span>
+</div>
+<div class="flex justify-between items-center pb-3 border-b border-green-200">
+<span class="text-gray-700">Compost Sales</span>
+<span class="font-bold text-xl text-gray-800">10%</span>
+</div>
+<div class="flex justify-between items-center pb-3 border-b border-green-200">
+<span class="text-gray-700">Grants & Funding</span>
+<span class="font-bold text-xl text-gray-800">15%</span>
+</div>
+</div>
+</div>
+
+<div class="bg-red-50 p-8 rounded-2xl border-2 border-red-300">
+<h3 class="text-3xl font-bold mb-6 text-red-700">Cost Breakdown</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center pb-3 border-b border-red-200">
+<span class="text-gray-700">Personnel (Salaries)</span>
+<span class="font-bold text-xl text-gray-800">45%</span>
+</div>
+<div class="flex justify-between items-center pb-3 border-b border-red-200">
+<span class="text-gray-700">Vehicles & Fuel</span>
+<span class="font-bold text-xl text-gray-800">25%</span>
+</div>
+<div class="flex justify-between items-center pb-3 border-b border-red-200">
+<span class="text-gray-700">Operations & Logistics</span>
+<span class="font-bold text-xl text-gray-800">15%</span>
+</div>
+<div class="flex justify-between items-center pb-3 border-b border-red-200">
+<span class="text-gray-700">Marketing & Tech</span>
+<span class="font-bold text-xl text-gray-800">15%</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="bg-gradient-to-r from-blue-500 to-purple-600 text-white p-8 rounded-2xl shadow-xl">
+<h3 class="text-3xl font-bold mb-6">Path to Sustainability</h3>
+<div class="grid md:grid-cols-3 gap-6">
+<div>
+<div class="text-sm opacity-90 mb-1">Break-Even</div>
+<div class="text-4xl font-bold">Month 8-10</div>
+</div>
+<div>
+<div class="text-sm opacity-90 mb-1">Profitability</div>
+<div class="text-4xl font-bold">Month 12</div>
+</div>
+<div>
+<div class="text-sm opacity-90 mb-1">ROI Timeline</div>
+<div class="text-4xl font-bold">18-24 Months</div>
+</div>
+</div>
+<p class="mt-6 text-lg opacity-90">
+With grant support for initial setup and community buy-in, CleanCycle becomes self-sustaining through service fees and resource recovery sales.
+</p>
+</div>
+</div>
+</div>
+
+<!-- Slide 12: Funding Ask -->
+<div class="slide bg-gradient-to-br from-green-600 to-emerald-700 text-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-8">Investment Opportunity</h2>
+<p class="text-2xl mb-12 opacity-90">Help us transform waste management in Tamale and create lasting impact</p>
+
+<div class="bg-white/10 backdrop-blur p-10 rounded-3xl mb-12">
+<h3 class="text-4xl font-bold mb-6">Funding Request</h3>
+<div class="text-7xl font-bold mb-4">$150,000 - $250,000</div>
+<p class="text-xl opacity-90">Seed funding to launch and scale operations in Year 1</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-white/10 backdrop-blur p-8 rounded-2xl">
+<h3 class="text-2xl font-bold mb-4">Use of Funds</h3>
+<ul class="space-y-3 text-lg">
+<li>🚛 <strong>40%</strong> - Vehicle fleet (15-20 Motorking tricycles)</li>
+<li>👥 <strong>30%</strong> - Staffing & training (100+ collectors)</li>
+<li>📱 <strong>15%</strong> - Technology development & maintenance</li>
+<li>📢 <strong>10%</strong> - Marketing & community campaigns</li>
+<li>⚙️ <strong>5%</strong> - Operations & contingency</li>
+</ul>
+</div>
+
+<div class="bg-white/10 backdrop-blur p-8 rounded-2xl">
+<h3 class="text-2xl font-bold mb-4">What You Get</h3>
+<ul class="space-y-3 text-lg">
+<li>✓ Measurable social & environmental impact</li>
+<li>✓ Regular progress reports with data insights</li>
+<li>✓ Brand visibility in community campaigns</li>
+<li>✓ Potential for carbon credit revenues</li>
+<li>✓ Replicable model for other cities</li>
+<li>✓ Partnership in Ghana's circular economy</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 13: Why Now -->
+<div class="slide bg-gray-900 text-white">
+<div class="max-w-6xl mx-auto">
+<h2 class="text-5xl font-bold mb-12">Why Now?</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-red-500/20 border-2 border-red-500 p-8 rounded-2xl">
+<div class="text-5xl mb-4">⚠️</div>
+<h3 class="text-2xl font-bold mb-4">The Crisis is Urgent</h3>
+<ul class="space-y-3 text-lg">
+<li>• Cholera outbreaks linked to poor sanitation</li>
+<li>• Climate change intensifying waste challenges</li>
+<li>• Youth unemployment at critical levels</li>
+<li>• Rapid urbanization overwhelming infrastructure</li>
+</ul>
+</div>
+
+<div class="bg-green-500/20 border-2 border-green-500 p-8 rounded-2xl">
+<div class="text-5xl mb-4">🚀</div>
+<h3 class="text-2xl font-bold mb-4">The Opportunity is Ripe</h3>
+<ul class="space-y-3 text-lg">
+<li>• Government prioritizing waste management</li>
+<li>• Mobile penetration enabling digital solutions</li>
+<li>• Growing awareness of circular economy</li>
+<li>• Community ready for sustainable change</li>
+</ul>
+</div>
+
+<div class="bg-blue-500/20 border-2 border-blue-500 p-8 rounded-2xl">
+<div class="text-5xl mb-4">💡</div>
+<h3 class="text-2xl font-bold mb-4">The Solution is Proven</h3>
+<ul class="space-y-3 text-lg">
+<li>• Similar models successful in Kenya, Rwanda</li>
+<li>• Technology validated through prototype</li>
+<li>• Strong community partnerships in place</li>
+<li>• Clear path to sustainability</li>
+</ul>
+</div>
+
+<div class="bg-purple-500/20 border-2 border-purple-500 p-8 rounded-2xl">
+<div class="text-5xl mb-4">🌍</div>
+<h3 class="text-2xl font-bold mb-4">The Impact is Scalable</h3>
+<ul class="space-y-3 text-lg">
+<li>• Replicable across 260+ cities in Ghana</li>
+<li>• Model for West Africa waste challenges</li>
+<li>• Alignment with UN SDGs 8, 11, 12, 13</li>
+<li>• Potential for carbon market participation</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 14: Call to Action -->
+<div class="slide bg-gradient-to-br from-green-500 via-blue-600 to-purple-700 text-white">
+<div class="max-w-6xl mx-auto text-center">
+<div class="mb-8">
+<svg viewBox="0 0 100 100" class="w-32 h-32 mx-auto">
+<path d="M30 50 Q20 30 35 20 L40 25 Q30 32 35 45" fill="white" opacity="0.9"/>
+<path d="M50 70 Q30 75 25 60 L30 55 Q35 65 48 63" fill="white" opacity="0.9"/>
+<path d="M70 50 Q80 70 65 80 L60 75 Q70 68 65 55" fill="white" opacity="0.9"/>
+<rect x="40" y="35" width="20" height="25" rx="2" fill="white"/>
+<rect x="40" y="32" width="20" height="4" rx="2" fill="white"/>
+<circle cx="50" cy="47" r="5" fill="#E91E63"/>
+</svg>
+</div>
+
+<h1 class="text-6xl font-bold mb-6">Join Us in Building a Cleaner Tamale</h1>
+<p class="text-3xl mb-12 opacity-90">Together, we can turn waste into wealth and create lasting change</p>
+
+<div class="grid md:grid-cols-3 gap-8 mb-12">
+<div class="bg-white/20 backdrop-blur p-6 rounded-2xl">
+<div class="text-5xl font-bold mb-2">100+</div>
+<div class="text-xl">Jobs Created</div>
+</div>
+<div class="bg-white/20 backdrop-blur p-6 rounded-2xl">
+<div class="text-5xl font-bold mb-2">500+</div>
+<div class="text-xl">Tons Diverted</div>
+</div>
+<div class="bg-white/20 backdrop-blur p-6 rounded-2xl">
+<div class="text-5xl font-bold mb-2">590+</div>
+<div class="text-xl">Beneficiaries</div>
+</div>
+</div>
+
+<div class="bg-white text-gray-900 p-10 rounded-3xl inline-block">
+<h3 class="text-3xl font-bold mb-6">Let's Talk</h3>
+<div class="space-y-4 text-xl">
+<div>
+<div class="text-gray-600 text-sm">Email</div>
+<div class="font-semibold">contact@cleancycle.gh</div>
+</div>
+<div>
+<div class="text-gray-600 text-sm">Phone</div>
+<div class="font-semibold">+233 XX XXX XXXX</div>
+</div>
+<div>
+<div class="text-gray-600 text-sm">Organization</div>
+<div class="font-semibold">Water-Lily Foundation</div>
+</div>
+</div>
+</div>
+
+<p class="mt-12 text-xl opacity-90">
+Schedule a meeting to see our full demo and discuss partnership opportunities
+</p>
+</div>
+</div>
+</div>
+
+<script>
+// Navigation controls
+document.addEventListener('keydown', (e) => {
+const container = document.querySelector('.slide-container');
+const slides = document.querySelectorAll('.slide');
+const currentSlide = Math.round(container.scrollTop / window.innerHeight);
+
+if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+if (currentSlide < slides.length - 1) {
+slides[currentSlide + 1].scrollIntoView({ behavior: 'smooth' });
+}
+} else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+if (currentSlide > 0) {
+slides[currentSlide - 1].scrollIntoView({ behavior: 'smooth' });
+}
+}
+});
+
+// Progress indicator
+const container = document.querySelector('.slide-container');
+const slides = document.querySelectorAll('.slide');
+
+// Create progress indicator
+const progressDiv = document.createElement('div');
+progressDiv.style.cssText = 'position: fixed; bottom: 20px; right: 20px; background: rgba(0,0,0,0.7); color: white; padding: 10px 20px; border-radius: 20px; font-size: 14px; z-index: 1000;';
+document.body.appendChild(progressDiv);
+
+container.addEventListener('scroll', () => {
+const currentSlide = Math.round(container.scrollTop / window.innerHeight) + 1;
+progressDiv.textContent = `${currentSlide} / ${slides.length}`;
+});
+
+progressDiv.textContent = `1 / ${slides.length}`;
+</script>
+</body>
+</html>
